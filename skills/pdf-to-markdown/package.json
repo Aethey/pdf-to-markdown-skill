@@ -1,0 +1,10 @@
+{
+  "name": "pdf-to-markdown-skill-runtime",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pinned local runtime for the pdf-to-markdown Skill",
+  "dependencies": {
+    "@firecrawl/pdf-inspector": "1.13.0"
+  }
+}

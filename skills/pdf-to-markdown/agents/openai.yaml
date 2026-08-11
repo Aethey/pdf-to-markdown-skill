@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF to Markdown"
+  short_description: "Convert PDFs locally with automatic OCR fallback"
+  default_prompt: "Use $pdf-to-markdown to convert my uploaded PDF into a local Markdown file and tell me which pages need careful review."
